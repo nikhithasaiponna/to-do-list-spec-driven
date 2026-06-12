@@ -1,1 +1,7 @@
-console.log("backend placeholder — replaced in Task 3");
+import { app } from "./app.js";
+
+const PORT = Number(process.env.PORT ?? 3001);
+
+app.listen(PORT, () => {
+  console.log(`backend listening on http://localhost:${PORT}`);
+});
