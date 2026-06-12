@@ -14,9 +14,7 @@ describe("initDb()", () => {
     const db = openDb(TMP_DB);
     initDb(db);
     const row = db
-      .prepare(
-        "SELECT name FROM sqlite_master WHERE type='table' AND name='_scaffold_ping'",
-      )
+      .prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='_scaffold_ping'")
       .get() as { name: string } | undefined;
     expect(row?.name).toBe("_scaffold_ping");
     db.close();

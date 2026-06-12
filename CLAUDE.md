@@ -17,6 +17,7 @@ Features are developed by producing documents through five sequential stages, wh
 5. `5-testing.md` — test plan, results, sign-off against stage 1
 
 Rules to follow when working on features:
+
 - When generating a later-stage doc, treat the earlier-stage doc as the authoritative input. Don't reintroduce requirements not traceable back to stage 1.
 - If a later stage forces a change to an earlier doc, **update the earlier doc** rather than letting them drift.
 - Feature folder names are kebab-case (e.g. `add-task`).
